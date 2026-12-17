@@ -111,3 +111,7 @@ streamlit run app.py
   ```powershell
   jupyter notebook notebooks/Weather_Trend_Forecasting.ipynb
   ```
+
+---
+
+Built by Maryam Bagia.
