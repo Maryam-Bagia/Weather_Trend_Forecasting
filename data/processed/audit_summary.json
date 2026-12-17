@@ -1,0 +1,54 @@
+{
+  "initial_rows": 43884,
+  "initial_cols": 41,
+  "final_rows": 43884,
+  "final_cols": 59,
+  "invalid_timestamps_dropped": 0,
+  "duplicates_removed": 0,
+  "coerced_to_nan": {},
+  "initial_missing_values": 0,
+  "sentinels_replaced": {
+    "air_quality_Carbon_Monoxide": 1,
+    "air_quality_Sulphur_dioxide": 1
+  },
+  "sensor_errors_corrected": {
+    "wind_kph": 1,
+    "gust_kph": 1
+  },
+  "imputed_counts": {
+    "wind_kph": 1,
+    "gust_kph": 1,
+    "air_quality_Carbon_Monoxide": 1,
+    "air_quality_Sulphur_dioxide": 1
+  },
+  "remaining_missing_values": 0,
+  "statistical_iqr_outliers": {
+    "temperature_celsius": 50,
+    "wind_kph": 38,
+    "precip_mm": 7250,
+    "pressure_mb": 130,
+    "humidity": 0,
+    "air_quality_PM2.5": 1582
+  },
+  "date_start": "2024-05-16",
+  "date_end": "2024-12-29",
+  "unique_dates_observed": 225,
+  "missing_calendar_dates_raw": [
+    "2024-07-22"
+  ],
+  "partial_days_filtered": 2,
+  "partial_days_filtered_dates": [
+    "2024-07-21",
+    "2024-12-29"
+  ],
+  "missing_calendar_days_interpolated": 2,
+  "unique_countries": 210,
+  "unique_locations": 248,
+  "raw_wind_max_kph": 2963.2,
+  "clean_wind_max_kph": 272.2,
+  "raw_pm25_max": 1614.1,
+  "clean_pm25_max": 1614.1,
+  "raw_co_min": -9999.0,
+  "clean_co_min": 81.0,
+  "scaled_feature_count": 18
+}

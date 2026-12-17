@@ -1,0 +1,23 @@
+Target,Model,MAE,RMSE,Val_RMSE,CV_Mean_RMSE,CV_Std_RMSE,Pct_Error_%,Pct_Metric_Type,R2,Directional_Acc_%
+Global Mean Temperature (°C),"SARIMAX (1,1,1)(1,0,1,7)",0.2275,0.2897,0.2634,,,1.26,MAPE,0.7816,57.14
+Global Mean Temperature (°C),XGBoost,0.2166,0.295,0.2497,0.3709,0.0928,1.2,MAPE,0.7735,57.14
+Global Mean Temperature (°C),Random Forest,0.2206,0.2952,0.2459,0.3385,0.111,1.22,MAPE,0.7732,59.52
+Global Mean Temperature (°C),Naive Persistence (t-1),0.226,0.2953,,0.2813,0.0555,1.25,MAPE,0.7731,0.0
+Global Mean Temperature (°C),Holt-Winters ExpSmoothing,0.2253,0.2972,0.2549,,,1.24,MAPE,0.7701,57.14
+Global Mean Temperature (°C),Ensemble (Hybrid Top-3),0.224,0.3016,0.2403,,,1.24,MAPE,0.7632,59.52
+Global Mean Temperature (°C),LightGBM,0.232,0.3019,0.2686,0.3399,0.0953,1.28,MAPE,0.7628,59.52
+Global Mean Temperature (°C),HistGradientBoosting,0.2362,0.3096,0.3419,0.3677,0.0989,1.3,MAPE,0.7505,54.76
+Global Mean Temperature (°C),Ensemble (Stacking Ridge),0.2466,0.3197,,,,1.36,MAPE,0.734,54.76
+Global Mean Temperature (°C),Ridge Regression (Baseline),0.253,0.3315,0.2449,0.6257,0.5453,1.4,MAPE,0.714,61.9
+Global Mean Temperature (°C),Moving Average (7-Day),0.311,0.3879,,,,1.74,MAPE,0.6084,61.9
+Global Mean Precipitation (mm),Ridge Regression (Baseline),0.0272,0.0377,0.0651,0.0608,0.0047,22.49,sMAPE,0.0988,73.81
+Global Mean Precipitation (mm),"SARIMAX (1,1,1)(1,0,1,7)",0.0303,0.0403,0.0634,,,24.96,sMAPE,-0.031,66.67
+Global Mean Precipitation (mm),Ensemble (Stacking Ridge),0.0324,0.0416,,,,26.62,sMAPE,-0.0998,64.29
+Global Mean Precipitation (mm),Moving Average (7-Day),0.0306,0.0421,,,,25.02,sMAPE,-0.1246,64.29
+Global Mean Precipitation (mm),Holt-Winters ExpSmoothing,0.0334,0.0438,0.0624,,,27.2,sMAPE,-0.2175,71.43
+Global Mean Precipitation (mm),Random Forest,0.0384,0.0455,0.0659,0.0554,0.0093,30.01,sMAPE,-0.316,54.76
+Global Mean Precipitation (mm),Ensemble (Hybrid Top-3),0.0381,0.0471,0.0601,,,29.99,sMAPE,-0.4078,52.38
+Global Mean Precipitation (mm),LightGBM,0.0381,0.0492,0.0645,0.0536,0.0088,29.51,sMAPE,-0.5336,54.76
+Global Mean Precipitation (mm),HistGradientBoosting,0.0409,0.0523,0.0621,0.0523,0.0079,31.15,sMAPE,-0.7376,54.76
+Global Mean Precipitation (mm),Naive Persistence (t-1),0.0383,0.0525,,0.067,0.0142,29.97,sMAPE,-0.7472,0.0
+Global Mean Precipitation (mm),XGBoost,0.0471,0.0573,0.0626,0.0582,0.0068,35.07,sMAPE,-1.0822,52.38
